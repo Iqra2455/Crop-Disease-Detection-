@@ -527,13 +527,8 @@ Treatment & Prevention Recommendations
 
 ---
 
-# 📸 Screenshots
-
-Add your application screenshots here.
-
-Example:
-
 ```markdown
+# 📸 Screenshots
 
 ![Home Page](./ScreenShots/home.jpeg)
 
