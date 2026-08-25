@@ -535,20 +535,19 @@ Example:
 
 ```markdown
 
-### 🏠 Home Page
-![Home Page](ScreenShots/home.jpeg)
+![Home Page](./ScreenShots/home.jpeg)
 
-### 📤 Upload Page
-![Upload Page](ScreenShots/upload.jpeg)
+### 🕹️ Upload Page
+![Upload Page](./ScreenShots/upload.jpeg)
 
 ### 🔬 Disease Analysis
-![Disease Analysis](ScreenShots/crop.jpeg)
+![Disease Analysis](./ScreenShots/crop.jpeg)
 
-### 📤 Dashboard Page
-![Upload Page](ScreenShots/Dashboard(2).jpeg)
+### 🕹️ Dashboard Page
+![Dashboard Page](./ScreenShots/Dashboard%20(2).jpeg)
 
 ### 📊 Dashboard
-![Dashboard](ScreenShots/dashboard.jpeg)
+![Dashboard](./ScreenShots/dashboard.jpeg)
 
 ---
 
