@@ -555,6 +555,8 @@ Treatment & Prevention Recommendations
 
 ![Dashboard](./ScreenShots/dashboard.jpeg)
 
+![Dashboard](./ScreenShots/multi.jpeg)
+
 ---
 
 # 🚧 Future Improvements
