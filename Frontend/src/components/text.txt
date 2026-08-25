@@ -1,0 +1,14 @@
+User Image Upload
+        ↓
+CNN Model (Disease Detection)
+        ↓
+Backend sends result to AI API
+        ↓
+AI generates:
+- treatment
+- prevention
+- advice
+        ↓
+Save in Database
+        ↓
+Show to User + Chat option

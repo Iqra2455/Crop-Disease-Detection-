@@ -1,0 +1,412 @@
+{
+  "detect": "Detect",
+  "features": "Features",
+  "how_it_works_nav": "How it Works",
+  "account": "Account",
+  "my_dashboard": "My Dashboard",
+  "language": "Language",
+  "logout": "Logout Account",
+  "login": "Login",
+  "register": "Register",
+  "hero": {
+    "badge": "Powered by deep learning vision models",
+    "title_part1": "Detect crop",
+    "title_part2": "diseases in",
+    "title_part3": "seconds",
+    "description": "Snap a photo of any leaf — our AI identifies the disease, scores severity, and recommends treatment. Built for farmers, simple for everyone.",
+    "upload_btn": "Upload a leaf",
+    "learn_more": "Learn more",
+    "accuracy": "accuracy",
+    "diseases": "diseases",
+    "response": "response",
+    "early_blight": "Early blight",
+    "last_scan": "Last scan",
+    "healthy": "Healthy",
+    "scans_today": "Today Scans"
+  },
+  "trust_bar": {
+    "heading": "Trusted by growers and co-ops across three continents",
+    "partners": {
+      "p1": "Sunridge Co-operative",
+      "p2": "GreenAcre Farms",
+      "p3": "Delta Valley Growers",
+      "p4": "Highland AgriTrust",
+      "p5": "Riverbend Collective",
+      "p6": "Meadowlark Estates"
+    }
+  },
+  "features_section": {
+    "badge": "Why growers switch",
+    "title": "Everything you need, nothing you don't",
+    "subtitle": "One camera scan replaces a guessing game that used to take days and a trip to the extension office.",
+    "items": {
+      "instant_scan": {
+        "title": "Instant leaf scanning",
+        "desc": "Point your camera at any leaf and get a diagnosis in under two seconds — no lab, no waiting."
+      },
+      "accuracy": {
+        "title": "98% diagnostic accuracy",
+        "desc": "Trained on millions of field images across 50+ crop diseases, validated by agronomists."
+      },
+      "severity": {
+        "title": "Severity scoring",
+        "desc": "Every scan comes with a severity score so you know what needs attention now versus later."
+      },
+      "treatment": {
+        "title": "Treatment timelines",
+        "desc": "Get a step-by-step treatment plan mapped to your crop stage, not a generic pesticide list."
+      },
+      "offline": {
+        "title": "Works offline in the field",
+        "desc": "Scans queue automatically and sync the moment you're back in signal range."
+      },
+      "all_crops": {
+        "title": "Built for every crop",
+        "desc": "From leafy greens to orchard trees — the model adapts to what you're growing."
+      }
+    }
+  },
+  "how_it_works": {
+    "title": "Three steps. Under two seconds.",
+    "subtitle": "No account setup, no sample shipping, no waiting on a callback.",
+    "step1_title": "Snap a photo",
+    "step1_desc": "Open the app in the field and photograph any leaf showing signs of stress.",
+    "step2_title": "AI analyzes it",
+    "step2_desc": "Our vision model cross-references the image against 50+ known disease patterns in real time.",
+    "step3_title": "Get your plan",
+    "step3_desc": "Receive a severity score and a treatment timeline built for your crop's growth stage."
+  },
+  "testimonials": {
+    "title": "Farmers trust their eyes. Now their phones too.",
+    "items": {
+      "t1": {
+        "initials": "MR",
+        "name": "Marcus R.",
+        "role": "Tomato grower, 40 acres",
+        "quote": "I used to lose a week to guessing before a spray. Now I know within the hour whether it's blight or just leaf curl."
+      },
+      "t2": {
+        "initials": "AS",
+        "name": "Amara S.",
+        "role": "Co-op agronomist",
+        "quote": "We roll this out to twenty smallholder farms. The severity score alone has cut unnecessary pesticide use significantly."
+      },
+      "t3": {
+        "initials": "DK",
+        "name": "Devraj K.",
+        "role": "Orchard manager",
+        "quote": "Offline mode is the real win — half our orchard has no signal, and scans just sync later without any extra thought."
+      }
+    }
+  },
+  "cta_section": {
+    "title": "Your next scan could save the season",
+    "subtitle": "Free for your first 20 scans. No credit card, no lab, no waiting on a callback.",
+    "upload_btn": "Upload a leaf",
+    "learn_btn": "See how it works"
+  },
+  "footer": {
+    "description": "AI-powered crop disease detection, built for the field, not the lab.",
+    "product": {
+      "title": "Product"
+    },
+    "company": {
+      "title": "Company"
+    },
+    "resources": {
+      "title": "Resources"
+    },
+    "links": {
+      "how_it_works": "How it works",
+      "accuracy_report": "Accuracy report",
+      "supported_crops": "Supported crops",
+      "pricing": "Pricing",
+      "about": "About",
+      "careers": "Careers",
+      "blog": "Field notes (blog)",
+      "contact": "Contact",
+      "help_center": "Help center",
+      "api_docs": "API docs",
+      "partner_coops": "Partner co-ops",
+      "status": "Status"
+    },
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "supported_crops": {
+    "badge": "AI Vision · Live Coverage",
+    "title_part1": "Supported Crops & ",
+    "title_part2": "Pathology Intelligence",
+    "subtitle": "Continuous, sub-second AI detection across diverse agricultural leaf specimens — trained on hundreds of thousands of field-verified samples.",
+    "stat_species": "Crop Species",
+    "stat_classes": "Disease Classes",
+    "stat_samples": "Training Samples",
+    "node": "NODE-0{{num}}",
+    "diagnoses": "Detection Log",
+    "classes": "CLASSES",
+    "more": "more",
+    "status_ready": "READY",
+    "status_scanning": "SCANNING",
+    "explore_btn": "Scan This Crop Leaf",
+    "cta_title": "Have a Leaf Specimen?",
+    "cta_desc": "Upload your crop leaf image directly to start AI pathology detection in seconds.",
+    "upload_now": "Upload Leaf Image Now",
+    "samples_label": "Leaf Specimen Samples:"
+  },
+  "crops": {
+    "potato": "Potato",
+    "tomato": "Tomato",
+    "corn": "Corn",
+    "cotton": "Cotton",
+    "wheat": "Wheat",
+    "rice": "Rice"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back to LeafGuard",
+      "subtitle": "Access your dual neural-net diagnostic workspace and historical agronomist logs.",
+      "usernameOrEmail": "Username or Email Address",
+      "usernamePlaceholder": "e.g., iqra_jamali or email@example.com",
+      "password": "Security Password",
+      "forgot": "Forgot?",
+      "authenticating": "Authenticating Session...",
+      "submit": "Establish Connection",
+      "noAccount": "Don't have a secure workspace profile?",
+      "createAccount": "Create an account",
+      "errors": {
+        "invalidCredentials": "Invalid username/email or password configuration.",
+        "connectionFailed": "Connection failed. Please verify your backend server."
+      }
+    },
+    "register": {
+      "title": "Grow smarter with AI",
+      "subtitle": "Create your account to start monitoring your fields with real-time, AI-driven insights.",
+      "username": "Username",
+      "email": "Email address",
+      "password": "Password",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password",
+      "creatingAccount": "Creating account...",
+      "createAccount": "Create account",
+      "alreadyAccount": "Already growing with us?",
+      "login": "Log in",
+      "strength": {
+        "weak": "Weak",
+        "fair": "Fair",
+        "good": "Good",
+        "strong": "Strong"
+      },
+      "messages": {
+        "success": "Account created successfully. Redirecting to login...",
+        "registrationFailed": "Registration failed. Please try again.",
+        "serverError": "Backend server error. Please try again shortly."
+      }
+    }
+  },
+  "diseases": {
+    "early_blight": "Early Blight",
+    "late_blight": "Late Blight",
+    "healthy": "Healthy",
+    "blight": "Blight",
+    "common_rust": "Common Rust",
+    "gray_leaf_spot": "Gray Leaf Spot",
+    "aphids": "Aphids",
+    "army_worm": "Army Worm",
+    "bacterial_blight": "Bacterial Blight",
+    "powdery_mildew": "Powdery Mildew",
+    "cotton_powdery_mildew": "Cotton Powdery Mildew",
+    "target_spot": "Target Spot",
+    "black_rust": "Black Rust",
+    "brown_rust": "Brown Rust",
+    "leaf_blight": "Leaf Blight"
+  },
+  "upload_section": {
+    "sidebar": {
+      "brand_name": "LeafGuard",
+      "pathology_analysis": "Pathology Analysis",
+      "audit_history": "Audit History",
+      "unknown_crop": "Unknown Crop",
+      "unknown_disease": "Unknown Disease",
+      "logout": "Logout"
+    },
+    "header": {
+      "workspace": "Workspace",
+      "pathology_analysis": "Pathology Analysis",
+      "download_pdf": "Download PDF",
+      "premium_account": "Premium Account"
+    },
+    "title_main": "Automated Leaf Pathology Analysis",
+    "title_report": "Diagnosis Report & Live Expert Assistant",
+    "subtitle": "Upload an image of your crop leaf for instantaneous computer vision evaluation and interactive expert care protocols.",
+    "select_engine_label": "Select Target Neural Engine",
+    "models": {
+      "wheat_corn_cotton": "🌾 Wheat, Corn & Cotton Model",
+      "potato_tomato": "🥔 Potato & Tomato Model"
+    },
+    "drop_specimen": "Drop your specimen or",
+    "browse_files": "browse files",
+    "supported_formats": "Supports JPEG, PNG, WEBP formats up to 10MB",
+    "scanning_pathology": "Scanning Pathology...",
+    "analyzing_sample": "Analyzing Sample...",
+    "run_diagnosis": "Run AI Diagnosis",
+    "instructions": {
+      "badge": "Diagnostic Guidelines",
+      "title": "Optimizing Specimen Analysis Accuracy",
+      "step1_title": "Ensure Proper Illumination",
+      "step1_desc": "Capture leaf photos under clear natural light to avoid shadow distortion.",
+      "step2_title": "Focus Directly on Lesions",
+      "step2_desc": "Center affected leaf parts clearly inside the camera boundary frame.",
+      "step3_title": "Single Leaf Frame",
+      "step3_desc": "Isolate one diseased leaf specimen per scan for highest precision.",
+      "step4_title": "Select the Correct Crop Model",
+      "step4_desc": "Choose the relevant crop neural model from the dropdown menu.",
+      "description": "Follow these practical guidelines for the best possible analysis accuracy.",
+      "security": "Secure processing: your images are safely analyzed in real time for pathology prediction."
+    },
+    "alerts": {
+      "mic_not_supported": "Your browser does not support Speech Recognition.",
+      "report_not_found": "Report content not found!",
+      "pdf_failed": "Failed to generate PDF report.",
+      "login_required": "Oops! You must log in to your account to access the diagnosis feature.",
+      "prediction_failed": "Prediction Failed",
+      "voice_error": "Difficulty encountered answering your voice query right now."
+    },
+    "report": {
+      "scan_id": "Scan ID",
+      "timestamp": "Timestamp",
+      "confidence": "Confidence Score",
+      "severity": "Severity Index",
+      "recovery": "Est. Recovery",
+      "days": "Days",
+      "immediate_action": "Immediate Action Required",
+      "prescribed_chemicals": "Prescribed Chemical Controls",
+      "preventative_care": "Long-Term Preventative Care Protocols",
+      "water_mgmt": "Water Management",
+      "temp_index": "Temperature Index",
+      "weather_cond": "Weather Conditions",
+      "unsupported_specimen": "Unsupported Specimen",
+      "healthy": "Healthy / No Disease",
+      "scan_another": "Scan Another Leaf Specimen",
+      "ai_analyzed": "AI Analyzed",
+      "new_scan": "New Scan",
+      "status": "Status",
+      "attention": "Attention Required",
+      "none": "None",
+      "ai_analyzed_image": "AI Analyzed Image",
+      "match": "Match",
+      "zoom": "Zoom",
+      "specimen": "Specimen",
+      "no_image": "No image is available for this scan.",
+      "diagnosis_summary": "Diagnosis Summary",
+      "what_this_means": "What This Means",
+      "summary_healthy": "Your {{crop}} leaf appears healthy with {{conf}} confidence. No signs of disease were found in the image.",
+      "summary_unhealthy": "Your {{crop}} leaf shows signs of {{disease}} (confidence: {{conf}}). Severity is estimated as {{severity}}.",
+      "healthy_meaning": "No immediate action is required. Continue regular monitoring.",
+      "unhealthy_meaning": "Follow the action plan and recommended treatment below to prevent further spread.",
+      "no_disease_indicators": "No disease indicators detected in the current scan.",
+      "risk_environment": "Risk & Environment",
+      "water": "Water",
+      "temperature": "Temperature",
+      "weather": "Weather",
+      "elevated": "Elevated Risk",
+      "low_risk": "Low Risk",
+      "risk_outlook": "Disease Risk Outlook",
+      "current_risk": "Current Risk",
+      "seven_day_outlook": "7-Day Outlook",
+      "why": "Why?",
+      "recommendation": "Recommendation",
+      "rec_healthy": "Continue monitoring and rescan if symptoms appear.",
+      "rec_unhealthy": "Follow the action below and rescan after treatment to check recovery.",
+      "forecast_disclaimer": "An estimate based on the current diagnosis and environmental conditions, not a live weather forecast.",
+      "immediate_action_plan": "Immediate Action Plan",
+      "action_standard_practice": "Continue standard agricultural practices.",
+      "action_rescan": "Rescan the crop if new symptoms appear.",
+      "treatment": "Treatment",
+      "no_chemical_required": "No chemical treatment is required.",
+      "healthy_treatment_desc": "Focus on monitoring, prevention, and proper water management.",
+      "chemical_warning": "Always follow product instructions and agricultural safety regulations before using chemicals.",
+      "recheck_notice": "Recheck the plant after {{window}} to confirm improvement.",
+      "prevention_title": "Preventative Care & Best Practices",
+      "ai_analysis": "AI Analysis",
+      "crop": "Crop",
+      "disease": "Disease",
+      "time": "Time",
+      "ai_disclaimer": "AI diagnosis is an assistive tool and should not replace advice from a professional agricultural expert.",
+      "download_report": "Download Report",
+      "share_report": "Share Report",
+      "copied": "Copied!",
+      "shared": "Shared!",
+      "scan_another_leaf": "Scan Another Leaf Specimen",
+      "crop_health_history": "Crop Health History",
+      "view_full_history": "View Full History",
+      "scan_hash": "Scan #{{id}}",
+      "previous_scan": "Previous scan",
+      "estimated_recovery_window": "the estimated recovery period"
+    },
+    "chatbot": {
+      "title": "LeafGuard AI Assistant",
+      "subtitle": "Ask questions about diagnosis, treatments, and crop care",
+      "input_placeholder": "Ask about treatment, dosage, or crop health...",
+      "listening": "Listening...",
+      "speaking": "AI Speaking...",
+      "send": "Send",
+      "live_assistant": "Live Expert Assistant",
+      "msgs_count": "{{count}} msgs",
+      "no_messages": "Ask any follow-up questions about treatments, dosage, or care guidelines for this scan.",
+      "formulating": "Formulating recommendation..."
+    },
+    "pdf": {
+      "brand_tagline": "AI-Powered Crop Health Intelligence",
+      "severity_badge": "Severity: {{severity}}",
+      "diagnostic_report_label": "{{crop}} Diagnostic Report",
+      "no_disease_identified": "No disease identified",
+      "confidence_score": "Confidence Score",
+      "recovery_time": "Recovery Time",
+      "diagnostic_model": "Diagnostic Model",
+      "environmental_risk_factors": "Environmental Risk Factors",
+      "not_provided": "Not provided",
+      "immediate_protocol": "Immediate Action Protocol",
+      "no_protocol": "No protocol recorded.",
+      "recommended_chemicals": "Recommended Chemicals",
+      "no_treatment_record": "No treatment record available.",
+      "preventative_measures": "Preventative Measures",
+      "no_prevention_record": "No prevention record available.",
+      "footer_note": "Generated by LeafGuard AI. Review with a qualified agricultural professional."
+    }
+  },
+  "specimen_ledger": {
+    "cataloging_specimen_records": "Cataloging specimen records...",
+    "field_log_eyebrow": "FIELD LOG NO. 07 — PERSONAL ARCHIVE",
+    "specimen_health_ledger": "Specimen Health Ledger",
+    "specimen_health_ledger_sub": "Systematic record of every leaf specimen scanned and its diagnostic outcome.",
+    "farmer_researcher": "Farmer · Researcher",
+    "email_address": "Email Address",
+    "collected_since": "Collected Since",
+    "recent_member": "Recent Member",
+    "privacy_note": "All records stored locally in your account and encrypted end-to-end.",
+    "total_scans": "Total Scans",
+    "healthy_records": "Healthy Records",
+    "infected_crops": "Infected Crops",
+    "field_scan_ledger": "Field Scan Ledger",
+    "ledger_empty_title": "Ledger is empty",
+    "ledger_empty_sub": "Scan your first crop leaf to log records here.",
+    "id": "ID",
+    "crop_type": "Crop Type",
+    "condition": "Condition / Disease",
+    "confidence": "Confidence",
+    "severity": "Severity",
+    "severity_high": "HIGH",
+    "severity_moderate": "MODERATE",
+    "severity_low": "LOW",
+    "severity_none": "NONE",
+    "chart_disease_trend": "Disease Diagnostics Trend",
+    "chart_disease_trend_sub": "Historical volume of scanned samples over time",
+    "chart_no_date_data": "No date timestamps available for trend analysis.",
+    "chart_healthy": "Healthy",
+    "chart_infected": "Infected",
+    "chart_health_composition": "Health Composition",
+    "chart_health_composition_sub": "Ratio of healthy vs infected diagnoses",
+    "chart_severity_breakdown": "SEVERITY BREAKDOWN"
+  }
+}
