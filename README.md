@@ -213,7 +213,7 @@ The overall application follows an AI-powered full-stack architecture:
 * HTML5
 * CSS3
 * Vite
-* Bootstrap / utility-based styling
+* Tailwind 
 * React localization
 
 ## Backend
@@ -250,6 +250,7 @@ The backend includes database integration for application data and user-related 
 * GitHub
 * VS Code
 * Google Colab
+* Kaggle Notebook
 * Postman
 
 ---
@@ -414,12 +415,6 @@ Example:
 GROQ_API_KEY=your_api_key_here
 ```
 
-Never commit your real API keys to GitHub.
-
-The `.env` file is already excluded through `.gitignore`.
-
----
-
 # ▶️ Run the Backend
 
 From the project root:
@@ -539,7 +534,8 @@ Add your application screenshots here.
 Example:
 
 ```markdown
-![Home Page](screenshots/home.png)
+![Home Page])
+
 
 ![Upload Page](screenshots/upload.png)
 
