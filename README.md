@@ -527,7 +527,7 @@ Treatment & Prevention Recommendations
 
 ---
 
-```markdown
+markdown
 # 📸 Screenshots
 
 ![Home Page](./ScreenShots/home.jpeg)
