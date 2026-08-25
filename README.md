@@ -544,6 +544,8 @@ Treatment & Prevention Recommendations
 
 ### AI Assistant 
 
+![AI Assistant](./ScreenShots/assistant.jpeg)
+
 
 ### 🕹️ Dashboard Page
 
