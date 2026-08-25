@@ -534,53 +534,21 @@ Add your application screenshots here.
 Example:
 
 ```markdown
-![Home Page])
 
+### 🏠 Home Page
+![Home Page](ScreenShots/home.jpeg)
 
-![Upload Page](screenshots/upload.png)
+### 📤 Upload Page
+![Upload Page](ScreenShots/upload.jpeg)
 
-![Disease Analysis](screenshots/analysis.png)
+### 🔬 Disease Analysis
+![Disease Analysis](ScreenShots/crop.jpeg)
 
-![Dashboard](screenshots/dashboard.png)
-```
+### 📤 Dashboard Page
+![Upload Page](ScreenShots/Dashboard(2).jpeg)
 
-You can create a `screenshots/` directory and place your selected application screenshots inside it.
-
----
-
-# 🔒 Security
-
-Sensitive information should never be committed to the repository.
-
-The project ignores:
-
-```text
-.env
-venv/
-venv311/
-node_modules/
-__pycache__/
-*.pyc
-Backend/upload/
-```
-
-Runtime uploaded images are intentionally excluded from version control.
-
----
-
-# ⚠️ Model File Note
-
-Some trained model files are relatively large.
-
-For example:
-
-```text
-crop_disease_model(3).keras
-```
-
-is larger than GitHub's recommended 50 MB file size.
-
-For future model versions, **Git LFS** or external model storage can be used to manage large ML artifacts more efficiently.
+### 📊 Dashboard
+![Dashboard](ScreenShots/dashboard.jpeg)
 
 ---
 
