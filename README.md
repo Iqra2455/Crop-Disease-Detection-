@@ -568,15 +568,11 @@ Possible future improvements include:
 * [ ] Add crop health score
 * [ ] Add Sindhi language support
 * [ ] Add Arabic language support
-* [ ] Add treatment history
-* [ ] Add farmer profile management
-* [ ] Add cloud deployment
-* [ ] Add mobile application
 * [ ] Add real-time agricultural alerts
 * [ ] Improve model explainability
 * [ ] Add Grad-CAM visual explanations
 * [ ] Add weather-based crop recommendations
-* [ ] Add AI-powered agricultural assistant
+
 
 ---
 
