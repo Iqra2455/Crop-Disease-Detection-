@@ -542,11 +542,14 @@ Treatment & Prevention Recommendations
 
 ![Disease Analysis](./ScreenShots/crop.jpeg)
 
+### AI Assistant 
+
+
 ### 🕹️ Dashboard Page
 
 ![Dashboard Page](./ScreenShots/Dashboard%20(2).jpeg)
 
-### 📊 Dashboard
+### 📊 Multilanguage Support
 
 ![Dashboard](./ScreenShots/dashboard.jpeg)
 
