@@ -1,4 +1,4 @@
-# 🌿 Crop Disease Detection — LeafScan AI
+# 🌿 Crop Disease Detection — LeafGuard AI
 
 An AI-powered crop disease detection application that helps farmers and users identify crop diseases from leaf images and receive intelligent treatment recommendations.
 
@@ -8,7 +8,7 @@ The system combines **Deep Learning, Computer Vision, FastAPI, React.js, and Gen
 
 ## 📌 Overview
 
-**LeafScan AI** is a smart crop disease detection platform designed to analyze crop leaf images and identify possible diseases using trained deep learning models.
+**LeafGuard AI** is a smart crop disease detection platform designed to analyze crop leaf images and identify possible diseases using trained deep learning models.
 
 Users can upload an image of a crop leaf, and the system:
 
@@ -646,7 +646,7 @@ Before using the application for real agricultural decisions, model predictions 
 
 ---
 
-# 🌾 LeafScan AI
+# 🌾 LeafGuard AI
 
 **AI-powered crop disease detection for smarter crop health analysis.**
 
